@@ -1,0 +1,7 @@
+candidate,interviewer,competency,score,evidence
+C001,Rina,communication,3,Explained refund policy change to 3 teams with a one-page FAQ
+C001,Rina,ownership,4,Fixed a billing bug nobody owned and wrote the postmortem
+C001,Rina,customer focus,2,Example was polite but no follow-up
+C002,Rina,communication,2,Answers were long and hard to follow
+C002,Rina,ownership,3,Led the migration of the help-desk tool
+C002,Rina,customer focus,3,Turned a 1-star review into a repeat customer

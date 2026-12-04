@@ -1,0 +1,12 @@
+Bilal Hossain
+bilal@example.org
+Chattogram
+
+EXPERIENCE
+Frontend Developer, Demo Agency, 2022 - 2024
+- React and TypeScript dashboards
+- Consumed REST endpoints from the backend team
+Intern, Demo Agency, Jun 2021 - Dec 2021
+
+SKILLS
+JavaScript, React, CSS, AWS S3 uploads

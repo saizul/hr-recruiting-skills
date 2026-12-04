@@ -1,0 +1,14 @@
+{
+  "role": "Backend Developer",
+  "must_have": [
+    {"skill": "Python", "synonyms": ["django", "fastapi"]},
+    {"skill": "SQL", "synonyms": ["postgresql", "mysql"]},
+    {"skill": "REST API", "synonyms": ["restful", "rest"]}
+  ],
+  "nice_to_have": [
+    {"skill": "Docker", "synonyms": ["containers"]},
+    {"skill": "AWS", "synonyms": ["ec2", "s3"]}
+  ],
+  "min_years": 3,
+  "locations": ["Dhaka", "Remote"]
+}

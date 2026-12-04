@@ -1,0 +1,36 @@
+{
+  "name": "hr-recruiting-skills",
+  "description": "Agent Skills for fair hiring: job description lint, blind resume screening, structured interview kits and offer letter checks.",
+  "owner": {
+    "name": "Saizul Amin",
+    "url": "https://github.com/saizul"
+  },
+  "plugins": [
+    {
+      "name": "hr-recruiting-skills",
+      "source": "./",
+      "description": "Agent Skills for fair, structured hiring: lint job descriptions for biased wording, inflated requirements and missing pay; blind-screen resumes against a rubric with quoted evidence and no auto-rejection; build structured interview kits and aggregate scorecards; and check offer letters, with Bangladesh Labour Act reference points.",
+      "category": "business",
+      "tags": [
+        "hr",
+        "recruiting",
+        "hiring",
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "job-description",
+        "resume-screening",
+        "structured-interview",
+        "offer-letter",
+        "bangladesh",
+        "dei"
+      ],
+      "skills": [
+        "./skills/job-description-lint",
+        "./skills/resume-screen",
+        "./skills/interview-kit",
+        "./skills/offer-letter-check"
+      ]
+    }
+  ]
+}
